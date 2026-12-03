@@ -451,8 +451,7 @@ documentation of this project.
     `main.cpp`, `deck.cpp`, `deck.h`, `game.cpp`, `game.h`, `ui.cpp` and
     `ui.h`.
 
-**Project link:** \[Insert the URL of your project repository here, for
-example your GitHub repository.\]
+**Project link:** https://github.com/C0DEFLUX/BlackJack_21_Trainer
 
 ## 6. Commented program code
 
